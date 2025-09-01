@@ -27,28 +27,3 @@ void draw () {
   Yspeed = Yspeed * -1;
  }
 }
- 
- 
- /*flytter til højre
- if (moveRight ==true) {
-  x = x + 1;
-
-
-if ((x> widht)|| (x <0))
-
- }
- //flytter til venstre
- if (x > 400 - 50){
-  moveRight = false; 
-  x = x - 1;
- }
-
-}*/
-
-/*boolean a = true;
-void keyPressed (){
-println(key);
-
-char a = 'a';
-if(key=='a'); {
-}*/
